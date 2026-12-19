@@ -371,9 +371,16 @@ export default function HomePage() {
   );
 
   useEffect(() => {
+    const clientId =
+      clientIdRef.current ||
+      (typeof crypto !== "undefined" && crypto.randomUUID
+        ? crypto.randomUUID()
+        : `${Date.now()}-${Math.random().toString(36).slice(2)}`);
+    clientIdRef.current = clientId;
+
     const lobby = supabase.channel("global-lobby", {
       config: {
-        presence: { key: clientIdRef.current || undefined },
+        presence: { key: clientId },
         broadcast: { self: false },
       },
     });
