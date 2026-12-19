@@ -38,6 +38,7 @@ export default function OpenGraphImage() {
           >
             <span
               style={{
+                display: "flex",
                 width: 10,
                 height: 10,
                 borderRadius: 999,
@@ -57,9 +58,16 @@ export default function OpenGraphImage() {
             gap: 40,
           }}
         >
-          <div style={{ display: "flex", flexDirection: "column", gap: 18 }}>
+          <div
+            style={{
+              display: "flex",
+              flexDirection: "column",
+              gap: 18,
+            }}
+          >
             <div
               style={{
+                display: "flex",
                 fontSize: 78,
                 fontWeight: 900,
                 letterSpacing: -3,
@@ -70,6 +78,7 @@ export default function OpenGraphImage() {
             </div>
             <div
               style={{
+                display: "flex",
                 fontSize: 32,
                 color: "#a1a1aa",
                 maxWidth: 700,
